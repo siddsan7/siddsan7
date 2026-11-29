@@ -1,29 +1,53 @@
-# Siddharth Sanjay | AI Engineer
+# Siddharth Sanjay
 
-I build AI systems in Python and like turning ideas from research papers into experiments. At SkipCourse, I worked on how a language model finds evidence for an academic assessment. In my own work, I’ve explored a different question: can a robot learn what a made-up word means well enough to navigate to it?
+**AI engineer building systems that can show their work.**
 
-**[AI engineering portfolio · siddharthsanjay.com](https://siddharthsanjay.com/)** · [Résumé](https://siddharthsanjay.com/resume/) · [LinkedIn](https://www.linkedin.com/in/siddharth-sanjay/) · [Email me](mailto:siddsan7@gmail.com)
+I build retrieval pipelines, recommendation systems, and tools that make model decisions easier to test and inspect. I studied computer science at Arizona State University.
 
-## AI engineering experience
+[Portfolio](https://siddharthsanjay.com/) · [Résumé](https://siddharthsanjay.com/resume/) · [LinkedIn](https://www.linkedin.com/in/siddharth-sanjay/) · [Email](mailto:siddsan7@gmail.com)
 
-As a **Software Engineering Intern at SkipCourse**, I refactored an academic assessment pipeline to use retrieval-augmented generation (RAG). The system searches for passages by meaning, then passes them to a language model to evaluate against academic standards. I connected Pub/Sub, Cloud Functions, Firestore, and Vertex AI on Google Cloud so assessments could run asynchronously.
+## Selected work
 
-I earned my **B.S. in Computer Science at Arizona State University** in May 2026. At ASU’s University College, I also led web development for pages serving 5,000+ users and mentored interns.
+### Harmonic Color Graph · chord recommendations with evidence
 
-## Selected experiments and projects
+I built a Python and FastAPI workbench that ranks possible next chords. Its LangGraph assistant explains the ranking using facts from the same tools musicians can inspect in the interface.
 
-### Platonic Goal Transfer · machine learning research
+In the October production benchmark, the assistant selected the right tools in **40/40 cases** and matched intent in **9/12 intent-scored cases**. The median recommendation took **10.73 seconds**, above the **8-second** target. [Benchmark report](https://github.com/siddsan7/HarmonicColorGraph/blob/main/harmonic-color-graph/docs/eval/ai-production-2026-10-02.md) · [Walkthrough](https://siddharthsanjay.com/projects/harmonic-color-graph/#walkthrough) · [Code](https://github.com/siddsan7/HarmonicColorGraph)
 
-I wanted to know which mistakes in training data would send a simulated robot to the wrong place. Before a follow-up experiment, I predicted that corrupting the name of its destination shape would hurt more than corrupting the floor description. Every method reached the correct destination on every trial, including a simple keyword baseline. That result changed what I could conclude from the test. I set the research question and recorded my prediction. AI agents designed, implemented, and ran the experiments. [Research case study](https://siddharthsanjay.com/projects/platonic-goal-transfer/) · [Code and results](https://github.com/siddsan7/platonic-goal-transfer)
+### Platonic Goal Transfer · can a made-up word specify a robot’s destination?
 
-### TruckerPath Dispatcher OS · AI product engineering
+I framed the research question and recorded my prediction before the run. AI agents designed, implemented, and ran the experiments in a simulated warehouse.
 
-I built a logistics prototype that lets a dispatcher inspect the eight factors behind a freight recommendation. A separate Gemini assistant turns product feedback into a hypothesis and an experiment plan. The demo uses seeded data and simulates booking, so visitors can explore the full decision. [Product walkthrough](https://siddharthsanjay.com/projects/truckerpath-dispatcher-os/#walkthrough) · [Code](https://github.com/siddsan7/truckerpathpm)
+**98.05% goal success with aligned training pairs vs. 51.40% with independently paired text.** This test used made-up goal words and **6,144 episodes per condition** across 12 previously evaluated layouts. An earlier test had reached 100% even with a keyword baseline, so it could not distinguish the methods. [Alias-transfer results](https://github.com/siddsan7/platonic-goal-transfer/blob/main/docs/alias-results.md) · [Earlier test](https://github.com/siddsan7/platonic-goal-transfer/blob/main/docs/followup-results.md) · [Code](https://github.com/siddsan7/platonic-goal-transfer)
 
-### Harmonic Color Graph · recommendation systems and evaluation
+### Companion · a local capture app for Obsidian
 
-I built a Python and FastAPI service that ranks possible next chords, then connected a LangGraph assistant that explains each choice using evidence from the ranking tools. I tested tool use and user intent separately. The assistant called the correct tools in all 40 benchmark cases and matched the user’s intent in 9 of the 12 cases scored for intent. [Engineering walkthrough](https://siddharthsanjay.com/projects/harmonic-color-graph/#walkthrough) · [Code](https://github.com/siddsan7/HarmonicColorGraph)
+Companion saves quick notes and source excerpts as readable Markdown in an Obsidian vault. Its decision ledger lets me set conditions for revisiting a decision when new evidence arrives.
 
-## Outside engineering
+**366 Windows checks passed, with one skipped.** The documented desktop suite covered interrupted saves, import recovery, and archive restore. A separate check opened a generated note in Obsidian. [Verification report](https://github.com/siddsan7/Companion/blob/main/docs/verification-ticket16.md) · [Code](https://github.com/siddsan7/Companion)
 
-I play guitar and piano, beatbox, and enjoy trivia, chess, sports, debating, and cubing.
+### TruckerPath Dispatcher OS · explainable freight ranking
+
+I extended an existing route planner with a logistics prototype that exposes the **eight factors** behind a freight recommendation. A dispatcher can change preferences, inspect the ranking, and walk through a simulated booking with seeded data. [Walkthrough](https://siddharthsanjay.com/projects/truckerpath-dispatcher-os/#walkthrough) · [Fork and code](https://github.com/siddsan7/truckerpathpm)
+
+I also built **ToneScope**, a native audio workbench for comparing dry and processed audio. Its independent tests check effects against numerical references and deliberately introduce faults to see whether the tests catch them. [ToneScope walkthrough](https://siddharthsanjay.com/projects/tonescope/#walkthrough) · [Evaluation design](https://github.com/siddsan7/ToneScope/tree/main/evals)
+
+## Engineering experience
+
+- **SkipCourse.** I refactored an academic assessment pipeline to retrieve supporting passages before a language model evaluates them. I connected Pub/Sub, Cloud Functions, Firestore, and Vertex AI so assessments could run asynchronously.
+- **ASU University College.** I led development of web pages serving **5,000+ users** and mentored interns. [Experience and résumé](https://siddharthsanjay.com/resume/#experience)
+
+## GitHub stats
+
+**3,148 contributions in the preceding year** · **15 public repositories** · Snapshot on Nov 28, 2026. [Contribution activity](https://github.com/siddsan7#js-contribution-activity-description) · [Repositories](https://github.com/siddsan7?tab=repositories)
+
+<a href="https://github.com/siddsan7#js-contribution-activity-description">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=siddsan7&amp;show_icons=true&amp;hide_rank=true&amp;theme=github_dark&amp;hide_border=true">
+    <img alt="Live GitHub stats for Siddharth Sanjay, including commits, pull requests, and issues" src="https://github-readme-stats.vercel.app/api?username=siddsan7&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true" width="445">
+  </picture>
+</a>
+
+**Tools I work with** · Python, FastAPI, LangGraph, React, TypeScript, and Google Cloud.
+
+Outside code, I play guitar and piano, beatbox, and will usually say yes to trivia or chess.
