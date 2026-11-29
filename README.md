@@ -35,7 +35,7 @@ I also built **ToneScope**, a native audio workbench for comparing dry and proce
 ## Engineering experience
 
 - **SkipCourse.** I refactored an academic assessment pipeline to retrieve supporting passages before a language model evaluates them. I connected Pub/Sub, Cloud Functions, Firestore, and Vertex AI so assessments could run asynchronously.
-- **ASU University College.** I led development of web pages serving **5,000+ users** and mentored interns. [Experience and résumé](https://siddharthsanjay.com/resume/#experience)
+- **ASU University College.** I led development of web pages serving **5,000+ users** and mentored interns. [Engineering experience](https://siddharthsanjay.com/#experience)
 
 ## GitHub stats
 
